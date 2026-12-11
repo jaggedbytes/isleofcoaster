@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f0e6" />
+    <title>Tiny Tracks</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f4f0e6; color: #243c35; font: 500 15px/1.5 system-ui, sans-serif; }
+      main { width: min(520px, calc(100% - 32px)); padding: 30px 28px; border: 1px solid #e2dfd3; border-radius: 12px; background: #faf8f1; text-align: center; }
+      .mark { display: flex; justify-content: center; align-items: end; gap: 4px; width: 42px; height: 42px; margin: 0 auto 19px; padding: 9px; border-radius: 12px; background: #e2e8d8; transform: rotate(-4deg); }
+      .mark i { width: 5px; border: 1.5px solid #42674f; border-radius: 5px 5px 0 0; }.mark i:nth-child(1) { height: 10px; }.mark i:nth-child(2) { height: 20px; }.mark i:nth-child(3) { height: 14px; }
+      .eyebrow { margin: 0 0 7px; color: #7c9273; font: 10px ui-monospace, monospace; letter-spacing: .17em; text-transform: uppercase; }
+      h1 { margin: 0 0 9px; font: 600 34px/1.05 Georgia, serif; letter-spacing: -.04em; }
+      p { max-width: 330px; margin: 0 auto 21px; color: #788078; font-size: 13px; }
+      button { padding: 11px 19px; border: 0; border-radius: 7px; background: #536f53; color: #fffdf5; font: 600 13px system-ui, sans-serif; cursor: pointer; }
+      button:hover { background: #3f6048; }
+      .hint { margin-top: 16px; color: #9a9b8e; font: 9px ui-monospace, monospace; letter-spacing: .08em; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="eyebrow">A little coaster workshop</p>
+      <h1>Tiny Tracks</h1>
+      <p>Lay a few rails, take a turn, and see where your little island goes.</p>
+      <button id="open-game" type="button">Open the workshop →</button>
+      <div class="hint">STRAIGHTS · TURNS · YOUR IMAGINATION</div>
+    </main>
+    <script type="module" src="./splash.ts"></script>
+  </body>
+</html>
